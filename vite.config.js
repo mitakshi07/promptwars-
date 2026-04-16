@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/promptwars-/',
+  base: '/moviesync/',
   plugins: [react()],
   server: {
     host: '0.0.0.0',
